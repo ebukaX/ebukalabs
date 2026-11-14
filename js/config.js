@@ -1,7 +1,7 @@
 /* Everything you edit lives in this file. The other scripts are logic, leave them alone. */
 
 /* 1 of 4. Contact email. Use an address you own and check often. */
-var EMAIL='hello.ebukalabs@gmail.com';
+var EMAIL='ebuka.labs@gmail.com';
 
 /* 2 of 4. Social links. Paste full https:// addresses. Empty buttons stay greyed out. */
 var LINKS={substack:'https://substack.com/@conyeka',linkedin:'',github:'https://github.com/ebukaX'};
