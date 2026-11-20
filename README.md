@@ -8,9 +8,9 @@ I'm Ebuka, a solo builder exploring ideas, learning through making, and turning 
 
 ## What I'm building
 
-- **Notes and Reminders**: [one line on what it does]
-- **Kyberdive**: [one line on what it does]
-- **Critical Thinking platform**: [one line on what it does]
+- **Notes and Reminders**: [coming soon]
+- **Kyberdive**: [coming soon]
+- **Critical Thinking platform**: [coming soon]
 
 ## What I do
 
@@ -18,7 +18,7 @@ Product design, user research, UI/UX design, prototyping, web design and brand i
 
 ## Get in touch
 
-[mfaraday99@gmail.com] · [LinkedIn] · [https://substack.com/@conyeka]
+[ebuka.labs@gmail.com] · [LinkedIn] · [https://substack.com/@conyeka]
 
 ## About this site
 
