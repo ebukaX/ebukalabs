@@ -137,7 +137,7 @@ details li{font:500 12.5px var(--m);border:1px solid var(--grey);border-radius:9
 .ab .btn:hover{background:var(--pink);color:#fff;border-color:var(--pink)}
 .how{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin:0 0 34px}.how div{padding:16px 16px 0 0}.how b{display:block;font:700 18px var(--d);letter-spacing:-.02em;margin-bottom:4px}.how span{color:var(--grey);font-size:15px}.links{display:flex;gap:12px;flex-wrap:wrap}
 @media(max-width:700px){.how{grid-template-columns:1fr}}
-@media(max-width:860px){.ab{grid-template-columns:1fr}.ph{aspect-ratio:16/10}}
+@media(max-width:860px){.ab{grid-template-columns:1fr}.ph{width:min(78%,380px);aspect-ratio:4/5;margin-inline:auto}}
 /* contact */
 ::placeholder{color:var(--grey);opacity:1}
 .topic{border:0;padding:0;margin:0;min-width:0}.topic legend{padding:0;margin-bottom:8px}.topic div{display:flex;flex-wrap:wrap;gap:8px}.topic label{display:block;position:relative}.topic input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}.topic span{display:block;border:1.5px solid var(--fg);border-radius:99px;padding:9px 16px;font:500 14px var(--b)}.topic input:checked+span{background:var(--fg);color:var(--bg)}.topic input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3px}
